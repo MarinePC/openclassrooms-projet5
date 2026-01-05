@@ -1,0 +1,25 @@
+.grid {
+  margin-top: 24px;
+  display: grid;
+  gap: 48px;
+  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 380px));
+  justify-content: center;
+}
+
+/* Tablette */
+@media (max-width: 1280px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 380px));
+    gap: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 780px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+    gap: 20px;
+  }
+}

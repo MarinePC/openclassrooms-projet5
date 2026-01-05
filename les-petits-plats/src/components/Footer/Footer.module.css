@@ -1,0 +1,12 @@
+.footer {
+  padding : 58px 0;
+  background: black;
+  color: white;
+
+  display: grid;
+  place-items: center;
+
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}

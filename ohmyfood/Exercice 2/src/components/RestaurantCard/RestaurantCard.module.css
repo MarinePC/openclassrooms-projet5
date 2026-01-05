@@ -1,0 +1,73 @@
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 180px;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.newBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #99e2d0;
+  color: #1b6150;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.content {
+  padding: 20px;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.location {
+  font-size: 16px;
+  color: #7e7e7e;
+  margin: 5px 0 0;
+}
+
+.favoriteButton {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease;
+}
+
+.favoriteButton:hover {
+  transform: scale(1.2);
+}
+
+.heartIcon {
+  width: 24px;
+  height: 24px;
+  stroke: #000;
+}
+
+.liked .heartIcon {
+  stroke: none;
+}

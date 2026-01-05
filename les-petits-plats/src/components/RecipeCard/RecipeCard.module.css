@@ -1,0 +1,177 @@
+.card {
+  width: 100%;
+  max-width: 380px;
+  height: 731px;
+
+  border-radius: 21px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.thumb {
+  position: relative;
+  width: 100%;
+  height: 253px;
+  background: #f3f3f3;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.time {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: #ffd15b;
+  padding: 6px 10px;
+  border-radius: 14px;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-family: var(--font-anton), system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+
+  margin-top: 32px;
+  margin-bottom: 29px;
+
+  width: 330px;
+  max-width: calc(100% - 32px);
+}
+
+.inner {
+  width: 330px;
+  max-width: calc(100% - 32px);
+
+  height: 329px;
+  overflow: hidden;
+}
+
+.sectionLabel {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #777;
+  font-weight: 500;
+}
+
+.desc {
+  margin: 0 0 16px;
+  color: #333;
+  line-height: 1.4;
+  font-size: 14px;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ingredients {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+}
+
+.ingredient {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ingName {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ingQty {
+  font-size: 13px;
+  color: #777;
+}
+
+/* responsive */
+
+/* Tablette */
+@media (max-width: 1280px) {
+  .card {
+    height: 731px; 
+  }
+}
+
+/* Mobile horizontale */
+@media (max-width: 780px) {
+  .card {
+    max-width: 680px;
+    height: auto; 
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .thumb {
+    width: 42%;
+    height: auto;
+    min-height: 180px; 
+    flex-shrink: 0;
+  }
+
+  .img {
+    height: 100%;
+  }
+
+  .content {
+    width: 58%;
+    align-items: flex-start;
+    padding: 16px 16px 18px;
+  }
+
+  .title {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 10px;
+    font-size: 18px;
+  }
+
+  .inner {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .desc {
+    -webkit-line-clamp: 3;
+    margin-bottom: 12px;
+  }
+
+  .ingredients {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .time {
+    top: 12px;
+    right: 12px;
+  }
+}
+
+

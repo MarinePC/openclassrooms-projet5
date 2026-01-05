@@ -1,0 +1,44 @@
+.header {
+  position: relative;
+  width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  min-height: clamp(360px, 45vw, 667px);
+  background-image: url("/Logo/header-background.png");
+  background-size: cover;
+  background-position: 60% 70%;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.302);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 2vw, 29px);
+  padding: clamp(24px, 4vw, 56px);
+}
+
+.logo {
+  position: absolute;
+  top: clamp(20px, 4vw, 51px);
+  left: clamp(20px, 5vw, 69px);
+  height: auto;
+}
+
+.title {
+  margin: 0;
+  text-align: center;
+  color: #ffd15b;
+  font-weight: 400;
+  font-size: clamp(26px, 3.2vw, 44px);
+}
+
+.searchWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
